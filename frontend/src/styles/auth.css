@@ -1,0 +1,146 @@
+/* ─── AUTH PAGE ─── */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Dark background with faint pattern */
+.auth-bg {
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url('https://assets.nflxext.com/ffe/siteui/vlv3/9d3533b2-0e2b-40b2-95a1-77941e26953b/a32bafe4-f6b1-4b9b-b29b-b1d5c592bccc/IN-en-20240311-popsignuptwoweeks-perspective_alpha_website_large.jpg')
+    center/cover no-repeat fixed;
+  z-index: 0;
+}
+
+/* Centered card */
+.auth-box {
+  position: relative;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+  border-radius: 6px;
+  padding: 48px 52px 56px;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.auth-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #e50914;
+  font-size: 32px;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+  display: block;
+}
+
+.auth-box h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+/* ─── FORM ─── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.auth-form input {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 5px;
+  padding: 14px 16px;
+  font-size: 15px;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.auth-form input::placeholder {
+  color: rgba(255,255,255,0.4);
+}
+
+.auth-form input:focus {
+  border-color: rgba(255,255,255,0.5);
+  background: rgba(255,255,255,0.12);
+}
+
+/* ─── SUBMIT BUTTON ─── */
+.auth-btn {
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s, transform 0.15s;
+  font-family: inherit;
+  letter-spacing: 0.3px;
+}
+
+.auth-btn:hover:not(:disabled) {
+  background: #f40612;
+  transform: scale(1.01);
+}
+
+.auth-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* ─── ERROR ─── */
+.auth-error {
+  background: rgba(229, 9, 20, 0.15);
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  border-radius: 5px;
+  padding: 11px 14px;
+  font-size: 14px;
+  color: #ff6b6b;
+  margin-bottom: 14px;
+}
+
+/* ─── SWITCH LINK ─── */
+.auth-switch {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth-switch a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.auth-switch a:hover { color: #e50914; }
+
+/* ─── TEST HINT ─── */
+.auth-hint {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 5px;
+  border: 1px solid rgba(255,255,255,0.08);
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.8;
+}

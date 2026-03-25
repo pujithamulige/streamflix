@@ -1,0 +1,26 @@
+.row {
+  margin-left: 40px;
+  margin-top: 20px;
+}
+
+.row h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #e5e5e5;
+  margin-bottom: 4px;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: scroll;
+  /* IMPORTANT: must be visible so hover card is not clipped */
+  overflow-y: visible;
+  padding: 60px 10px;
+  gap: 10px;
+  scrollbar-width: none; /* hide scrollbar Firefox */
+}
+
+/* hide scrollbar Chrome/Safari */
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
